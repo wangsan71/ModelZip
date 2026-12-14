@@ -1,0 +1,22 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Generated benchmark corpora & local harvested binaries
+data/
+
+# Scratch / personal test outputs & binary archives
+reports/artifacts/
+reports/image_test/
+reports/pdf_test/
+*.bzip
+*.bzraw
+*.ckpt/
+*.dec.ckpt/

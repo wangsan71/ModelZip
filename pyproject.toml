@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "betterzip"
+version = "0.1.0"
+description = "Personal LLM & Neural Parameter Compression Lab (ts_zip / LoRA / NNCP / INR + OpenVINO NPU/CPU)"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.6.0",
+    "transformers>=4.50.0",
+    "openvino>=2025.0.0",
+    "peft>=0.14.0",
+    "constriction>=0.3.5",
+    "zstandard>=0.23.0",
+    "pefile>=2024.8.26",
+    "accelerate>=1.0.0",
+    "safetensors>=0.5.0",
+    "huggingface_hub>=0.29.0",
+    "numpy>=1.26.0",
+    "pillow>=10.0.0",
+    "matplotlib>=3.8.0",
+    "typer>=0.15.0",
+    "rich>=13.0.0",
+    "onnx>=1.16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+betterzip = "betterzip.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
